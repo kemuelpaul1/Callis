@@ -41,3 +41,11 @@ app-example
 # generated native folders
 /ios
 /android
+
+.env
+
+
+generate files
+/generated_plan_files
+/generated_sql_files
+/generated_app_plan_files
